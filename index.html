@@ -1,587 +1,175 @@
-<!doctype html>
-<html lang="kr">
-
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Roman Matviy, A Full-stack Developer from Lviv, Ukraine">
-    <meta name="keywords" content="content">
-    <title>SEHOON OH | Developer's Portfolio</title>
-    <link rel="preload"
-        href="https://fonts.googleapis.com/css?family=Josefin+Sans%7CLora%7CMerriweather%7CRoboto&display=swap"
-        type="font/woff2" as="font" crossorigin="anonymous">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.slim.min.js" as="script">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/js/bootstrap.bundle.min.js"
-        as="script">
-    <link rel="preload" href="./js/vue.min.js" as="script">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" as="script">
-    <link rel="preload" href="./js/main.js" as="script">
-    <link rel="preload" href="./js/animhead.min.js" as="script">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.2.0/lazysizes.min.js" as="script">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
-    <link rel="preload"
-        href="https://maps.googleapis.com/maps/api/js?key=AIzaSyCDLVfUDe3mgO5zuGojTYlQ8h_ik7Y0rRs&callback=initMap"
-        as="script">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/css/bootstrap.min.css"
-        as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript>
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/css/bootstrap.min.css">
-    </noscript>
-    <link rel="preload" href="./css/style.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript>
-        <link rel="stylesheet" href="./css/style.min.css">
-    </noscript>
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css" as="style"
-        onload="this.onload=null;this.rel='stylesheet'"><noscript>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-    </noscript>
-    <link rel="icon" type="image/png" href="./img/logo/favicon.png"><noscript>
-        <style>
-            #loader-wrapper,
-            #loader-wrapper .loader-section,
-            #loader-wrapper .loader-section.section-left,
-            #loader-wrapper .loader-section.section-right {
-                display: none;
-            }
-        </style>
-    </noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오세훈 포트폴리오</title>
+<meta name="description" content="오세훈 — 문제를 정의하고, 운영되는 서비스로 끝까지 만드는 개발자">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="site.css">
 </head>
+<body id="top">
 
-<body>
-    <div id="loader-wrapper">
-        <div class="loader-section section-left"></div>
-        <div class="loader-section section-right"></div>
-        <div class="intro" style="z-index:1;">
-            <div class="tt-text-intro">
-                <h1 class="tt-headline letters rotate-2"><span class="tt-words-wrapper author"><b class="is-visible"
-                            style="opacity:1;"><i class="in"><em>I</em></i><i class="in"><em>'</em></i><i
-                                class="in"><em>m</em></i><i class="in"><em>&nbsp;</em></i><i class="in"><em>R</em></i><i
-                                class="in"><em>o</em></i><i class="in"><em>m</em></i><i
-                                class="in"><em>a</em><em>n</em></i><i class="in"><em>&nbsp;</em></i><i
-                                class="in"><em>M</em></i><i class="in"><em>a</em></i><i
-                                class="in"><em>t</em><em>v</em><em>i</em><em>y</em></i></b><b style="opacity:1;"><i
-                                class="out"><em>I</em></i><i class="out"><em>'</em></i><i class="out"><em>m</em></i><i
-                                class="out"><em>&nbsp;</em></i><i class="out"><em>F</em></i><i
-                                class="out"><em>r</em></i><i class="out"><em>o</em></i><i class="out"><em>m</em></i><i
-                                class="out"><em>&nbsp;</em></i><i class="out"><em>U</em></i><i
-                                class="out"><em>k</em></i><i class="out"><em>r</em></i><i class="out"><em>a</em></i><i
-                                class="out"><em>i</em></i><i class="out"><em>n</em></i><i
-                                class="out"><em>e</em></i></b></span></h1>
-            </div>
-            <h2 class="main-subtitle center tt-sub-intro">Full-stack developer</h2><br>
-        </div>
+<nav id="nav"><div class="wrap">
+  <a href="index.html" class="logo disp">SEHOON<b>.</b>OH</a>
+  <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <ul id="menu" class="menu">
+    <li class="dd"><a href="portfolio.html">Portfolio</a>
+      <ul class="dd-menu">
+        <li><a href="portfolio.html#p1"><small>01</small>핫딜캐치</a></li>
+        <li><a href="portfolio.html#p2"><small>02</small>AI 주식·코인 뉴스 자동 발행</a></li>
+        <li><a href="portfolio.html#p3"><small>03</small>AI 학교 수업 플랫폼</a></li>
+        <li><a href="index.html#projects"><small>≡</small>프로젝트 한눈에 보기</a></li>
+      </ul>
+    </li>
+    <li class="dd"><a href="index.html#more">More</a>
+      <ul class="dd-menu">
+        <li><a href="index.html#more">팀 프로젝트 · 사이드 프로젝트</a></li>
+        <li><a href="index.html#oss">오픈소스 기여</a></li>
+      </ul>
+    </li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="circle" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <h1 class="disp">SEHOON<span class="dot">. OH</span></h1>
+      <p class="lead kr">문제를 정의하고,<br>운영되는 서비스로 끝까지 만듭니다.</p>
+      <p class="role">오세훈 · 백엔드 · 자동화 · 1인 기획/개발/운영</p>
+      <div class="badge"><span class="dot"></span><div><small>지금 운영 중 · 바로가기</small>
+        <div class="live">
+          <a href="https://www.hotdealcatch.kro.kr/" target="_blank" rel="noopener">핫딜캐치 ↗</a>
+          <a href="https://www.threads.com/@ai_stock_crypto_summary_news" target="_blank" rel="noopener">AI 뉴스 · Threads ↗</a>
+          <a href="https://t.me/ai_stock_crypto_summary_news" target="_blank" rel="noopener">AI 뉴스 · Telegram ↗</a>
+        </div></div></div>
+      <div class="btns">
+        <a class="btn p" href="portfolio.html">Portfolio →</a>
+        <a class="btn g" href="#contact">Contact</a>
+      </div>
     </div>
-    <div id="Roman_Matviy">
-        <div class="top"><a href="#top"><i class="icon arrow_up"></i></a></div>
-        <header id="top" class="header">
-            <nav class="navbar navbar-expand-lg navbar-light bg-light">
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mr-auto">
-                        <li class="nav-item"><a class="nav-link" href="https://sedoll.github.io">Home <span
-                                    class="sr-only">(current)</span></a></li>
-                        <li class="nav-item"><a class="nav-link" href="#about"><b>About Me</b></a></li>
-                        <li class="nav-item"><a class="nav-link" href="#skillset">Skills</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <!-- 깃 허브-->
-                <a href="https://github.com/sedoll" target="_blank" class="nav-link sicon">
-                    <i class="fa fa-github fa-3x" aria-hidden="true"></i>
-                </a>
-                <!-- 네이버 블로그 -->
-                <a href="https://blog.naver.com/tmvmffpsej" target="_blank" class="nav-link sicon" title="네이버 블로그">
-                    <i class="fa fa-bold fa-3x" aria-hidden="true" title="네이버 블로그"></i>
-                </a>
-                <!-- velog 블로그 -->
-                <a href="https://velog.io/@sedo11" target="_blank" class="nav-link sicon" title="velog 블로그">
-                    <i class="fa fa-bold fa-3x" aria-hidden="true" title="velog 블로그"></i>
-                </a>
-                <!-- youtube -->
-                <a href="https://www.youtube.com/channel/UCgJ8iR8g3_7Cx-kqZZAcRrQ" target="_blank" class="nav-link sicon">
-                    <i class="fa fa-youtube-play fa-3x" aria-hidden="true"></i>
-                </a>
-                <!-- instagram -->
-                <a href="https://www.instagram.com/se_do11/" target="_blank" class="nav-link sicon">
-                    <i class="fa fa-instagram fa-3x" aria-hidden="true"></i>
-                </a>
-                <!-- <a class="nav-link sicon" v-for="(social, index) of socials" :href="social.url" target="_blank">
-                    <icon :class="social.icon"></icon>
-                </a> -->
-                <button class="navbar-toggler" type="button" data-toggle="collapse"
-                    data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                    aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            </nav>
-            <section id="home" class="cover-two">
-                <div class="clouds"></div>
-                <div class="overlay"></div>
-                <div class="intro">
-                    <div class="tt-text-intro">
-                        <h1 class="tt-headline letters rotate-2" style="z-index:100"><span
-                                class="tt-words-wrapper author" style="width:100% !important"><b class="is-visible"
-                                    style="opacity:1;"><i class="in"><em>I</em></i><i class="in"><em>'</em></i><i
-                                        class="in"><em>m</em></i><i class="in"><em>&nbsp;</em></i><i
-                                        class="in"><em>S</em></i><i class="in"><em>e</em></i><i
-                                        class="in"><em>h</em><em>o</em></i><i class="in"><em>o</em><em>n</em></i><i
-                                        class="in"><em>&nbsp;</em></i><i class="in"><em>O</em></i><i
-                                        class="in"><em>H</em></i></b>
-                                <b style="opacity:1;"><i class="out"><em>I</em></i><i class="out"><em>'</em></i><i
-                                        class="out"><em>m</em></i><i class="out"><em>&nbsp;</em></i><i
-                                        class="out"><em>F</em></i><i class="out"><em>r</em></i><i
-                                        class="out"><em>o</em></i><i class="out"><em>m</em></i><i
-                                        class="out"><em>&nbsp;</em></i><i class="out"><em>K</em></i><i
-                                        class="out"><em>o</em></i><i class="out"><em>r</em></i><i
-                                        class="out"><em>e</em></i><i class="out"><em>a</em></i></b></span></h1>
-                    </div>
-                    <h2 class="main-subtitle center tt-sub-intro">Development Portfolio</h2><br><a v-if="show"
-                        v-on:click="show=!show" class="btn btn-lg textBTN bg-transparent" href="#all"><span
-                            style="color:#fff;"><i class="icon flask"></i>WORK EXPERIENCE </span></a><a v-if="!show"
-                        v-on:click="show=!show" class="btn btn-lg textBTN bg-transparent"
-                        href="mailto:roman@matviy.pp.ua"><span style="color:#fff;"><i class="icon briefcase"></i>Hire Me
-                        </span></a>
-                </div>
-            </section><a v-if="show" href="#about" class="arrow bounce"><i class="icon arrow_down"></i></a><a
-                v-if="!show" href="#allProjects" class="arrow bounce"><i class="icon arrow_down"></i></a>
-        </header>
-        <section v-if="show" id="about" class="about pt-5 pb-4">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight">About me</h2>
-                    <h2 class="subtitle d-none d-md-block">About</h2>
-                </div>
-                <div class="abouts" v-for="(aboutMe, index) of abouts">
-                    <div class="row">
-                        <div class=" col-lg-5 col-md-12 col-12 mr-md-5 mr-0 mt-md-0 mt-4 align-self-center"
-                            v-on:click="modalOpen"><img data-src="./img/me/colorMe.jpg"
-                                class="lazyload mt-3 mb-3 d-block img-fluid"
-                                title="Full-stack developer Ukraine/Lviv Roman Matviy"
-                                alt="Full-stack developer Ukraine/Lviv Roman Matviy" /></div>
-                        <div class="col-lg-6 col-md-12 col-12 p-5 align-self-center">
-                            <div class="row align-content-center mb-5">
-                                <div class="text align-content-center">
-                                    <p class="text size inline"><span>Hello World :&rpar;</span><br>My name is
-                                    <h2 class="name inline"><span
-                                            class="wow animated bounceInRight">SeHoon</span>&nbsp;<span
-                                            class="wow animated bounceInLeft">OH</span>&nbsp;</h2>I'm From Korea
-                                    <h3 class="profession inline">Full-stack web developer</h3>&nbsp; <p>저는 신입 개발자로, 주로 Java와 Python을 사용하여 소프트웨어를 개발합니다. 
-                                    데이터베이스 관리 시스템으로는 MySQL과 MariaDB를 다룰 수 있으며, 웹 개발에 필요한 HTML, CSS, JavaScript, 그리고 jQuery를 활용할 수 있습니다. 
-                                    새로운 기술과 도전을 즐기며 항상 학습 중이며, 문제 해결 능력을 키우고 싶어 노력하고 있습니다. 
-                                    효율적이고 사용자 친화적인 솔루션을 제공하는 데 관심이 많으며, 협업 능력을 향상시켜 프로젝트에 기여하고 싶습니다. 
-                                    포트폴리오를 통해 제 작업물을 자세히 살펴보실 수 있습니다. 감사합니다!</p> <a href="#contact">let's get in
-                                        touch.</a></p>
-                                </div>
-                            </div>
-                            <div class="download-button wow tada"><a class="btn btn-lg textBTN bg-transparent mr-3"
-                                    href="./pdf/Roman.Matviy.CV.pdf"><i class="icon file_download"></i>Download CV
-                                </a><a class="btn btn-lg textBTN transparent" href="#contact"><i
-                                        class="icon briefcase"></i>Hire Me </a></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section v-if="show" id="skillset" class="skillset pt-5 pb-5">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight pb-3">My Skills</h2>
-                    <h2 class="subtitle d-none d-md-block">Skills</h2>
-                </div>
-                <div class="row justify-content-around mb-3">
-                    <div id="skillFrontEnd" class="col-md-4 col-12">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>Front-end</h3>
-                        </div>
-                        <div class="frontEnds" v-for="(frontEnd, index) of frontEnds"><strong class="text m-2 pb-2">{{
-                                frontEnd.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:frontEnd.num + '%'}"
-                                    aria-valuenow="frontEnd.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="frontEnd.num"><b class="number">{{ frontEnd.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div id="skillBackEnd" class="col-md-4 col-12">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>Back-end</h3>
-                        </div>
-                        <div class="backEnds" v-for="(backEnd, index) of backEnds"><strong class="text m-2">{{
-                                backEnd.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:backEnd.num + '%'}"
-                                    aria-valuenow="backEnd.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="backEnd.num"><b>{{ backEnd.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div id="skillFrameworks" class="col-md-4 col-12">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>Framework</h3>
-                        </div>
-                        <div class="cms" v-for="(framework, index) of frameworks"><strong class="text m-2">{{
-                                framework.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:framework.num + '%'}"
-                                    aria-valuenow="framework.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="framework.num"><b>{{ framework.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div id="skill" class="col-md-4 col-12 mt-5">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>Others</h3>
-                        </div>
-                        <div class="skills" v-for="(skill, index) of skills"><strong class="text m-2">{{
-                                skill.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:skill.num + '%'}"
-                                    aria-valuenow="skill.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="skill.num"><b>{{ skill.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div id="skillTools" class="col-md-4 col-12 mt-5">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>Tools</h3>
-                        </div>
-                        <div class="tool" v-for="(tool, index) of tools"><strong class="text m-2">{{
-                                tool.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:tool.num + '%'}"
-                                    aria-valuenow="tool.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="tool.num"><b>{{ tool.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div id="skillProgramms" class="col-md-4 col-12 mt-5">
-                        <div class="section-title wow animated fadeInUp mb-3">
-                            <h3>IDE</h3>
-                        </div>
-                        <div class="tool" v-for="(program, index) of programs"><strong class="text m-2">{{
-                                program.name}}</strong>
-                            <div class="progress mb-3">
-                                <div class="progress-bar" role="progressbar" :style="{ width:program.num + '%'}"
-                                    aria-valuenow="program.num" aria-valuemin="0" aria-valuemax="100"
-                                    :data-color="program.num"><b>{{ program.num}}</b>%</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- <div v-if="show" id="languages" class="languages pt-5 pb-5">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight">My Languages</h2>
-                    <h2 class="subtitle d-none d-md-block">Languages</h2>
-                </div>
-                <div class="row justify-content-around">
-                    <div class="d-none d-md-block col-lg-2 col-md-7 col-7 mt-lg-0 mt-md-4"><img
-                            data-src="img/languages/bg.png" title="world languages" alt="world languages"
-                            class="lazyload img-fluid world" /></div>
-                    <div class="col-lg-2 col-md-6 col-6 single-chart language" v-for="(language, index) of languages">
-                        <svg viewBox="0 0 36 36" class="circular-chart" :circle-color="language.num">
-                            <path class="circle-bg"
-                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                            <path class="circle" :stroke-dasharray="language.num + ', 100'"
-                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                            <text x="18" y="20.35" class="percentage">{{ language.name}}</text>
-                            <h3 class="align-content-end">{{ language.num}}%</h3>
-                            <h4>{{ language.level}}</h4>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-        <section v-if="show" id="projects" class="projects pt-5 pb-3 mb-5">
-            <div class="container">
-                <div class="section-title">
-                    <a href="/project/pro02/web/WEB-INF/index.html">
-                        <h2 class="title wow bounceInRight" style="color:#242937 !important;">My Projects 1</h2>
-                    </a>
-                    <h2 class="subtitle d-none d-md-block" style="color:#F8F8F8 !important;">Projects</h2>
-                </div>
-                <div class="row justify-content-center mt-5 mb-5">
-                    <div id="carouselExampleIndicators"
-                        class="col-xl-6 col-lg-7 col-md-8 col-sm-10 col-11 carousel sliderProject1"
-                        data-ride="carousel">
-                        <ol class="carousel-indicators">
-                            <li v-for="(project, index) in projects" data-target="#carouselExampleIndicators"
-                                :data-slide-to="index" @click="selectProject(index)"
-                                :class="'project-' + index +{'active':selectedProjectIndex===index}"
-                                :placeholder="project.name"></li>
-                        </ol>
-                        <div class="carousel-inner"><img data-src="./img/desctop/head.png" alt="head"
-                                class="lazyload head d-block w-100" />
-                            <div :class="'carousel-item ' + project.active" v-for="(project, index) of projects">
-                                <div class="imgProjectCarousel"><img
-                                        :data-src="'./img/projects/' + project.url + '-screen.png'"
-                                        :title="project.name" :alt="project.name"
-                                        class="lazyload d-block w-100 mt-md-3 mt-sm-2 mt-2 pt-2"
-                                        style="position:absolute; z-index:11; top:-15px;" /><img
-                                        src="./img/projects/no-screenshot.png" alt="no-screenshot"
-                                        style="position:relative;" class="d-block w-100 mt-md-3 mt-sm-2 mt-2 pt-2" />
-                                </div>
-                            </div>
-                        </div><a
-                            style="font-size:30px;font-weight:bold;left:-100px;color:#000;margin-right:90%;width:10%;text-transform:uppercase"
-                            class="carousel-control-prev" href="#carouselExampleIndicators" role="button"
-                            data-slide="prev" @click="selectProject(index-1)">Prev </a><a
-                            style="font-size:30px;font-weight:bold;left:100px;color:#000;margin-left:90%;width:10%;text-transform:uppercase"
-                            class="carousel-control-next" href="#carouselExampleIndicators" role="button"
-                            data-slide="next" @click="selectProject(index+1)">Next </a>
-                        <div class="w-100"></div>
-                    </div>
-                    <div class="w-100"></div><img data-src="./img/desctop/foot.png" alt="foot"
-                        class="lazyload foot col-xl-6 col-lg-7 col-md-8 col-sm-10 col-11 d-block w-100" />
-                    <div class="w-100"></div>
-                    <div class="infoProject">
-                        <h3 class="section-title wow animated fadeInUp ml-3">Information about this project</h3>
-                        <div class="row justify-content-around">
-                            <div
-                                class="d-none d-md-block col-lg-6 col-md-5 col-sm-8 p-xl-5 p-lg-5 p-md-0 p-sm-3 p-3 mt-5">
-                                <i class="heading-title screenshot">Full screenshot </i><img style="width:100%"
-                                    :data-src="'./img/projects/' + project.url + '-full-screen.png'"
-                                    :title="project.name" :alt="project.name"
-                                    class="lazyload full-screenshot img-fluid p-1">
-                            </div>
-                            <div class="text description col-lg-6 col-md-5 col-sm-10 col-11 p-md-2 p-sm-3 p-3">
-                                <b>Project completion date:</b>&nbsp;<time pubdate :datetime="project.date">{{
-                                    project.date}}</time><br><br><b>Project Name:</b><a :href="'http://' + project.url"
-                                    class="pl-3">
-                                    <h3 class="display:d-inline-block">{{ project.name}}</h3>
-                                </a><br><b>URL:</b>&nbsp;<a :href="'http://' + project.url">http://{{
-                                    project.url}}</a><br><b>Source:</b>&nbsp;<a
-                                    :href="project.github">GitHub.com</a><br><b>Description:</b>&nbsp;{{ project.desc}}
-                                <br><br><b>The use of technology:</b>&nbsp; <h3 class="mt-3 ml-4">{{ project.skills}}
-                                </h3>
-                                <div class="w-100 mt-5"></div><i class="heading-title screenshot">Small screenshot
-                                </i><img style="width:100%" :data-src="'./img/projects/' + project.url + '-screen.png'"
-                                    :title="project.name" :alt="project.name"
-                                    class="lazyload desctop small-screenshot img-fluid p-1" />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="text row justify-content-around"><a class="btn btn-lg textBTN transparent" href="#top"
-                        v-on:click="show=!show"><span style="color:#fff;"><i class="far fa-list-alt"></i>View all
-                            projects </span></a>
-                    <div class="all ml-5"><b>All projects:</b>&nbsp;{{ projects.length}} </div>
-                    <div class="first mt-3"><b>The first project is over:</b>&nbsp;24 September 2018 </div>
-                </div>
-            </div>
-        </section>
-        <p id="all"></p>
-        <section v-if="!show" id="allProjects" class="projects pt-5 pb-3 mb-5">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight" style="color:#242937 !important;">All Projects</h2>
-                    <h2 class="subtitle d-none d-md-block" style="color:#F8F8F8 !important;">Projects</h2>
-                </div>
-                <div class="row justify-content-center mt-5 mb-5">
-                    <div class="cart1 project col-xl-3 col-lg-4 col-md-6 col-sm-12 col-12 m-2 list-group-item list-group-item-action"
-                        v-for="(project, index) of projects"><a :href="'http://' + project.url"
-                            :title="project.name"><img :src="'./img/projects/' + project.url + '-screen.png'"
-                                :title="project.name" :alt="project.name" class="d-block w-100 mt-3 mb-2 pt-1" />
-                            <h2>{{ project.name}}</h2>
-                            <div class="url"><a :href="'http://' + project.url">{{ project.url}}</a><br><a
-                                    :href="project.github">Source</a></div>
-                            <div class="date">{{ project.date}}</div>
-                            <div class="project-skills">{{ project.skills}}</div>
-                        </a></div>
-                </div>
-                <div class="text row justify-content-around" style="color:#000"><a v-on:click="show=!show"
-                        class="btn btn-lg textBTN bg-transparent2" href="#top"><span style="color:#745B86;"><i
-                                class="icon black home" style="color:#745B86;"></i>Go to home </span></a><a
-                        v-on:click="show=!show" class="btn btn-lg textBTN transparent"
-                        href="mailto:roman@matviy.pp.ua"><span style="color:#fff;"><i class="icon briefcase"></i>Hire Me
-                        </span></a>
-                    <div class="all ml-5"><b>All projects:</b>&nbsp;{{ projects.length}} </div>
-                    <div class="first"><b>The first project is over:</b>&nbsp;24 September 2018 </div>
-                </div>
-            </div>
-        </section>
-        <section v-if="show" id="certificates" class="certificates pt-5 pb-5">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight pb-3" style="color:#242937 !important;">My Certificates</h2>
-                    <h2 class="subtitle d-none d-md-block" style="color:#F8F8F8 !important;">Certificates</h2>
-                </div>
-                <div class="row justify-content-around mb-3">
-                    <div v-for="(certificate, index) of certificates"
-                        :href="'./certificate/PDF/cert-' + certificate.license + '.pdf'"
-                        class="text certificate col-lg-5 col-md-5 col-sm-11 col-11 mb-5 p-3"><img
-                            :data-src="'./certificate/thumbs/cert-' + certificate.license + '.jpg'"
-                            class="lazyload img-fluid mb-3" :title="'Certificate ' + certificate.name"
-                            :alt="'Certificate ' + certificate.name" /><br><b>Name:</b>&nbsp;<strong class="m-2 pb-2">{{
-                            certificate.name}}</strong><br><b>Date:</b>&nbsp;<strong class="m-2 pb-2">{{
-                            certificate.firstDate}}</strong><br><b>Re-certification:</b>&nbsp;<strong
-                            class="m-2 pb-2">{{ certificate.secondDate}}</strong><br><b>License:</b>&nbsp;<strong
-                            class="m-2 pb-2">{{ certificate.license}}</strong><br><b>Link:</b>&nbsp;<strong
-                            class="m-2 pb-2"><a :href="certificate.link">{{
-                                certificate.link}}</a></strong><br><b>Download:</b>&nbsp;<a
-                            :href="'./certificate/PDF/cert-' + certificate.license + '.pdf'">PDF</a>&nbsp;| <a
-                            :href="'./certificate/original/cert-' + certificate.license + '.jpg'">IMG</a></div>
-                </div>
-                <div class="row justify-content-around">
-                    <div class="all ml-5"><b>All certificates:</b>&nbsp;{{ certificates.length}} </div>
-                    <div class="first"><b>Date of receipt of the first certificate:</b>&nbsp;08 September 2018 </div>
-                </div>
-            </div>
-        </section>
-        <section v-if="show" id="contact" class="contact pt-5 pb-5">
-            <div class="container">
-                <div class="section-title">
-                    <h2 class="title wow bounceInRight" style="color:#242937 !important;">My Contact</h2>
-                    <h2 class="subtitle d-none d-md-block" style="color:#F8F8F8 !important;">Contact</h2>
-                </div>
-                <div class="w-100"></div>
-                <div class="row justify-content-center">
-                    <div class="text mb-5">Currently available for contract or full-time work, <br
-                            class="hidden-xs-down">and would love to hear from you </div>
-                </div>
-                <div class="row justify-content-center">
-                    <div class="text contactInfo col-md-5 col-sm-5 col-xs-12 mb-5" v-for="(aboutMe, index) of abouts">
-                        <strong class="pb-2">{{ aboutMe.fullname}}</strong><br><strong class="pb-2"><a
-                                :href="'mailto:' + aboutMe.email">{{ aboutMe.email}}</a></strong><br>skype:<strong
-                            class="pb-2">&nbsp;{{ aboutMe.skype}}</strong><br><strong class="pb-2"><a
-                                :href="'tel:' + aboutMe.phone">{{ aboutMe.phone}}</a></strong><br>location:<strong
-                            class="pb-2">&nbsp;{{ aboutMe.location}}</strong><br>nationality:<strong
-                            class="pb-2">&nbsp;{{ aboutMe.nationality}}</strong><br><strong class="pb-2"><a
-                                :href="'http://' + aboutMe.github">Github</a></strong><span>&nbsp;/&nbsp;</span><strong
-                            class="pb-2"><a
-                                :href="'http://' + aboutMe.linkedin">LinkedIn</a></strong><span>&nbsp;/&nbsp;</span><strong
-                            class="pb-2"><a :href="'http://' + aboutMe.facebook">Facebook</a></strong>
-                    </div>
-                    <div class="col-xs-12 col-sm-7 col-md-7">
-                        <form id="contact-form" class="form" method="post" action="index.html"><input type="text"
-                                name="foo" style="display:none;">
-                            <div class="form__control"><input class="form__input" type="text" id="name" name="name"
-                                    placeholder="Your name"><label class="form__label"><i
-                                        class="icon form user"></i></label></div>
-                            <div class="form__control"><input class="form__input" type="email" id="email" name="email"
-                                    placeholder="Your email"><label class="form__label"><i
-                                        class="icon form envelope"></i></label></div>
-                            <div class="form__control"><textarea class="form__textarea" id="message" name="message"
-                                    placeholder="Your message"></textarea><label class="form__label"><i
-                                        class="icon form pencil"></i></label></div>
-                            <div class="row row-xs-center">
-                                <div class="col-xs-7 col-md-9"><small class="form__error"></small></div>
-                                <div class="col-xs-5 col-md-12"><button class="form__submit btn text pull-xs-right"
-                                        id="sendEmail"><i class="icon paper_plane"></i>Send email</button></div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <footer class="footer pt-5">
-            <div class="container pt-5 mt-3">
-                <div class="row justify-content-around">
-                    <div id="menu" class="left col-12 col-sm-4 col-md-4 pt-5 p-3 mb-5"><strong class="main-subtitle"><b
-                                class="heading-title">Portfolio</b><br>Menu</strong>
-                        <div class="menu">
-                            <ul>
-                                <li v-for="(menu, index) of menus"><a :href="menu.url"><strong style="color:#fff;"
-                                            class="m-2">{{ menu.name}}</strong></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div id="links" class="center col-12 col-sm-4 col-md-4 pt-5 p-3 mb-5"><strong
-                            class="main-subtitle"><b class="heading-title">For developers</b><br>Links</strong>
-                        <div class="link">
-                            <ul>
-                                <li v-for="(link, index) of links"><a :href="link.url"><strong style="color:#fff;"
-                                            class="m-2">{{ link.name}}</strong></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div id="contacts" class="right col-12 col-sm-12 col-md-4 pt-5 p-3 mb-5"><strong
-                            class="main-subtitle"><b class="heading-title">My Feedbacks</b><br>Contacts</strong>
-                        <div class="contacts">
-                            <ul>
-                                <li v-for="(contact, index) of contacts"><i :class="contact.icon"></i><a
-                                        :href="contact.url"><strong style="color:#fff;" class="m-2">{{
-                                            contact.name}}</strong></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="container-fluid">
-                <div class="row justify-content-center">
-                    <div id="map"></div>
-                </div>
-            </div>
-            <div class="container-fluid">
-                <div class="row justify-content-center">
-                    <div class="section-title mt-5 pt-5">
-                        <h2 class="title wow bounceInRight">On social media</h2>
-                        <h2 class="subtitle d-none d-md-block">social media</h2>
-                    </div>
-                    <!-- 깃 허브-->
-                <a href="https://github.com/sedoll" target="_blank" class="nav-link sicon">
-                        <i class="fa fa-github fa-3x" aria-hidden="true"></i>
-                </a>
-                <!-- 네이버 블로그 -->
-                <a href="https://blog.naver.com/tmvmffpsej" target="_blank" class="nav-link sicon" title="네이버 블로그">
-                    <i class="fa fa-bold fa-3x" aria-hidden="true" title="네이버 블로그"></i>
-                </a>
-                <!-- velog 블로그 -->
-                <a href="https://velog.io/@sedo11" target="_blank" class="nav-link sicon" title="velog 블로그">
-                    <i class="fa fa-bold fa-3x" aria-hidden="true" title="velog 블로그"></i>
-                </a>
-                <!-- youtube -->
-                <a href="https://www.youtube.com/channel/UCgJ8iR8g3_7Cx-kqZZAcRrQ" target="_blank" class="nav-link sicon">
-                    <i class="fa fa-youtube-play fa-3x" aria-hidden="true"></i>
-                </a>
-                <!-- instagram -->
-                <a href="https://www.instagram.com/se_do11/" target="_blank" class="nav-link sicon">
-                    <i class="fa fa-instagram fa-3x" aria-hidden="true"></i>
-                </a>
-                    <div class="w-100"></div>
-                    <div class="copyright text pt-4 pb-3 mt-3">©&nbsp;Copyright&nbsp;2018&nbsp;-&nbsp;<span
-                            class="copyrightYear"></span>&nbsp;<a href="https://sedoll.github.io" class="link">{{
-                            about.fullname}}</a>
-                        <p class="w-100 mb-3"></p><a href="https://jigsaw.w3.org/css-validator/check/referer"
-                            target="_blank"><img style="border:0;width:88px;height:31px"
-                                data-src="https://jigsaw.w3.org/css-validator/images/vcss-blue" class="lazyload"
-                                alt="Правильний CSS!" /></a>
-                        <script>my_id = 169829; my_width = 88; my_height = 31; my_alt = "MyCounter - счётчик и статистика"; </script>
-                        <script src="https://get.mycounter.ua/counter2.0.js"></script><noscript><a target="_blank"
-                                rel="noreferrer" href="https://mycounter.ua/"><img
-                                    src="https://get.mycounter.ua/counter.php?id=169829"
-                                    title="MyCounter - счётчик и статистика" alt="MyCounter - счётчик и статистика"
-                                    width="88" height="31" border="0" /></a></noscript>
-                    </div>
-                </div>
-            </div>
-        </footer>
+    <div class="hero-side">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/83574029?v=4" alt="오세훈 프로필 사진" width="320" height="320">
+      <div class="note hand"><span class="pin"></span>기획서부터 배포·운영까지,<br>혼자서도 굴러가는<br>구조를 만드는 개발자</div>
     </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.slim.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/js/bootstrap.bundle.min.js" async
-        defer></script>
-    <script src="js/vue.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" defer></script>
-    <script src="js/main.js" defer></script>
-    <script src="js/animhead.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.2.0/lazysizes.min.js" async defer></script>
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCDLVfUDe3mgO5zuGojTYlQ8h_ik7Y0rRs&callback=initMap"
-        async defer></script>
-    
-    <!-- 상담 api -->
-    <!--Start of Tawk.to Script-->
-    <script type="text/javascript">
-        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-        (function(){
-        var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-        s1.async=true;
-        s1.src='https://embed.tawk.to/652532e4eb150b3fb99ff97a/1hccktjhr';
-        s1.charset='UTF-8';
-        s1.setAttribute('crossorigin','*');
-        s0.parentNode.insertBefore(s1,s0);
-        })();
-    </script>
-    <!--End of Tawk.to Script-->
+  </div>
+</header>
+
+<section id="projects"><div class="wrap">
+  <p class="label">Index</p>
+  <h2 class="h2 kr">주요 프로젝트</h2>
+  <p class="sub">각 프로젝트는 <b>문제 정의 → 가설 → 실행·검증 → 결과</b> 순서로 정리했고, 주요 의사결정은 선택지와 판단 근거를 함께 적었습니다.</p>
+  <table>
+    <thead><tr><th>프로젝트</th><th>구분</th><th class="idx-hide">기간</th><th class="idx-hide">역할</th><th>핵심 결과</th></tr></thead>
+    <tbody>
+      <tr><td><a href="portfolio.html#p1">핫딜캐치</a></td><td>개인 · 운영 중</td><td class="idx-hide">2026.08 ~ 현재</td><td class="idx-hide">1인 기획·개발·운영</td><td>토스쇼핑 Open API로 상품 공급 자동화, 앱인토스 미니앱 출시</td></tr>
+      <tr><td><a href="portfolio.html#p2">AI 주식·코인 뉴스 자동 발행</a></td><td>개인 · 운영 중</td><td class="idx-hide">2026.04 ~ 현재</td><td class="idx-hide">1인 기획·개발·운영</td><td>Threads 주간 평균 조회수 1,000회 이상, 3개 SNS 무인 발행</td></tr>
+      <tr><td><a href="portfolio.html#p3">AI 학교 수업 플랫폼</a></td><td>회사 (천재교육)</td><td class="idx-hide">2024.05 ~ 2024.09</td><td class="idx-hide">프론트·백엔드 (2인)</td><td>일 방문자 약 1,000 → 5,000명 이상, 부적절 응답 50 → 10건</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section id="featured"><div class="wrap">
+  <p class="label">Featured</p>
+  <h2 class="h2 kr">대표 프로젝트 상세</h2>
+  <p class="sub">문제 배경, 설계한 아키텍처, 의사결정과 트러블슈팅은 상세 페이지에 정리했습니다.</p>
+  <div class="grid">
+    <a class="mini" href="portfolio.html#p1"><span class="kind">PROJECT 01 · 운영 중</span><h3>핫딜캐치</h3><span class="when">2026.08 ~ 현재 · 1인</span><p>토스쇼핑 Open API로 상품 공급·가격 갱신을 자동화하고, 앱인토스 미니앱과 웹으로 동시에 운영하는 핫딜 큐레이션 서비스.</p><div class="tags"><span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span><span>Docker</span></div><span class="go">상세 보기 →</span></a>
+    <a class="mini" href="portfolio.html#p2"><span class="kind">PROJECT 02 · 운영 중</span><h3>AI 주식·코인 뉴스 자동 발행</h3><span class="when">2026.04 ~ 현재 · 1인</span><p>6개 이상 소스를 수집해 Gemini로 요약하고 Telegram·Threads·Instagram에 무인 발행. Threads 주간 평균 조회수 1,000회 이상.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>n8n</span><span>MariaDB</span></div><span class="go">상세 보기 →</span></a>
+    <a class="mini" href="portfolio.html#p3"><span class="kind">PROJECT 03 · 회사</span><h3>AI 학교 수업 플랫폼</h3><span class="when">2024.05 ~ 2024.09 · 천재교육</span><p>교사용 AI 채팅·독후감 첨삭·프롬프트 공유. 일 방문자 1,000 → 5,000명 이상, 부적절 응답 50 → 10건.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>OpenAI API</span><span>MSSQL</span></div><span class="go">상세 보기 →</span></a>
+  </div>
+</div></section>
+
+<!-- MORE -->
+<section id="more"><div class="wrap">
+  <p class="label">More Work</p>
+  <h2 class="h2 kr">팀 프로젝트 &amp; 사이드 프로젝트</h2>
+  <p class="sub">천재IT아카데미 팀 프로젝트와, 영상인식·하드웨어를 직접 만져 본 작업들입니다.</p>
+  <div class="grid">
+    <a class="mini" href="https://github.com/sedoll/OpenCV_SEnow" target="_blank" rel="noopener">
+      <span class="kind">졸업작품 · OPENCV</span><h3>OpenCV SEnow</h3><span class="when">대학교 종합설계 · 2023</span>
+      <p>"SNOW" 앱에서 착안한 실시간 카메라 필터. MediaPipe로 얼굴에 동물 귀·코를 맞춰 합성하고, CNN 표정 분류로 표정별 효과(볼록 렌즈·스케치)를 적용. 사진·음성 포함 영상 녹화 지원.</p>
+      <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>CNN</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/sedoll/Python_Opencv_Arduino" target="_blank" rel="noopener">
+      <span class="kind">영상인식 × 하드웨어</span><h3>Python OpenCV Arduino</h3><span class="when">개인 · 2023.02</span>
+      <p>웹캠으로 손 랜드마크 21개를 실시간 인식해, 편 손가락에 맞춰 아두이노 LED 5개를 켜고 끄는 제어 시스템. Firmata 프로토콜로 Python에서 핀을 직접 제어.</p>
+      <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>pyFirmata</span><span>Arduino</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/sedoll/Arduino_IR_RoomLightControl" target="_blank" rel="noopener">
+      <span class="kind">하드웨어 · IOT</span><h3>Arduino IR Room Light</h3><span class="when">개인 · 2021.05</span>
+      <p>침대에서 불을 끄고 싶어서 시작. 벽 스위치는 그대로 두고 서보모터가 IR 리모컨 신호에 따라 스위치를 눌러 주는 장치. 상태는 I2C LCD에 표시, LCD 절전 모드 지원.</p>
+      <div class="tags"><span>C++</span><span>Arduino</span><span>Servo</span><span>IRremote</span><span>I2C LCD</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/sedoll/LaNoireKoreanPatch" target="_blank" rel="noopener">
+      <span class="kind">개인 · 게임 현지화</span><h3>L.A. Noire 한글패치</h3><span class="when">개인 · 2026.10</span>
+      <p>Steam판 L.A. Noire 비공식 한글패치. 대사 자막·수첩·메뉴·단서 등 약 2만 2천 문장을 AI 번역 기반으로 옮김. 실행 파일은 건드리지 않아 런처 서명 검사를 통과하고, 원본 백업·원클릭 복구와 Steam 경로 자동 탐색 설치 스크립트 제공.</p>
+      <div class="tags"><span>Python</span><span>게임 리소스 파싱</span><span>폰트 교체</span><span>Claude · Gemma</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/sedoll/TheRedLanternKoreanPatch" target="_blank" rel="noopener">
+      <span class="kind">개인 · 게임 현지화</span><h3>The Red Lantern 한글패치</h3><span class="when">개인 · 2026.11</span>
+      <p>Unity 게임 The Red Lantern 비공식 한글패치. gzip+protobuf 대사 데이터의 고유 문장 4,359개를 교체하고, 동적 TMP 폰트를 Noto Sans KR로 바꿔 언어별 폰트 매핑을 연결. 번역 TSV로 패치를 다시 만드는 빌드 스크립트 제공.</p>
+      <div class="tags"><span>Python</span><span>UnityPy</span><span>protobuf</span><span>TextMeshPro</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/sedoll/team_pro4" target="_blank" rel="noopener">
+      <span class="kind">팀 프로젝트 · 5인</span><h3>HaeBeop</h3><span class="when">2023.10.10 ~ 10.25</span>
+      <p>학생을 위한 온라인 강의 플랫폼. Git 프로젝트 관리, 뉴스 크롤링, API, 강의·결제 기능 구현 담당.</p>
+      <div class="tags"><span>Java</span><span>Spring</span><span>jQuery</span><span>Bulma</span><span>MariaDB</span></div><span class="go">GitHub ↗</span></a>
+    <a class="mini" href="https://github.com/teampro05/team16" target="_blank" rel="noopener">
+      <span class="kind">팀 프로젝트 · 4인</span><h3>WordMaster</h3><span class="when">2023.12</span>
+      <p>초등·중등·수능·토익 단계별 영단어 강의 플랫폼. 강좌·강의 영상·수강 내역·강의 Q&amp;A·테스트, 교재(e-book) 관리, 이메일 인증, Spring Security 기반 회원/관리자 기능. 동영상 플레이어 개발과 사이트 백엔드 작업 담당.</p>
+      <div class="tags"><span>Java</span><span>Spring Boot</span><span>JPA</span><span>QueryDSL</span><span>Thymeleaf</span><span>MariaDB</span></div><span class="go">GitHub ↗</span></a>
+  </div>
+</div></section>
+
+<!-- OSS -->
+<section id="oss"><div class="wrap">
+  <p class="label">Open Source</p>
+  <h2 class="h2 kr">오픈소스 기여</h2>
+  <p class="sub">원인을 먼저 찾고, 기존 동작은 지키면서 가장 작은 변경으로 고치는 것을 원칙으로 합니다. 머지된 PR 4건 · 진행 중 7건.</p>
+  <div style="margin-top:28px">
+    <div class="pr"><div><div class="d">2026-11-29</div><span class="st">Merged</span></div><div><a href="https://github.com/jamesondh/chimera-vocal-synth/pull/194" target="_blank" rel="noopener">jamesondh/chimera-vocal-synth#194 ↗</a><p>노래 중 Vibrato 깊이 변경이 다음 음부터 적용되던 문제 수정 — 예약된 목표값만 교체해 소리 나는 음에 바로 반영, 테스트 추가</p></div></div>
+    <div class="pr"><div><div class="d">2026-11-21</div><span class="st">Merged</span></div><div><a href="https://github.com/tangency-labs/fieldcraft/pull/1028" target="_blank" rel="noopener">tangency-labs/fieldcraft#1028 ↗</a><p>읽을 수 없는 units 값이 있어도 나머지 환경설정은 유지하고 units만 기본값으로 읽도록 수정</p></div></div>
+    <div class="pr"><div><div class="d">2026-11-20</div><span class="st">Merged</span></div><div><a href="https://github.com/storytold/cadcraft/pull/3300" target="_blank" rel="noopener">storytold/cadcraft#3300 ↗</a><p>Windows에서 TEMP 경로가 길면 소켓 테스트가 패닉하던 문제 수정 — 소켓 경로 107바이트 한도 원인 분석 후 경로 단축</p></div></div>
+    <div class="pr"><div><div class="d">2026-11-20</div><span class="st">Merged</span></div><div><a href="https://github.com/lidge-jun/opencodex/pull/8973" target="_blank" rel="noopener">lidge-jun/opencodex#8973 ↗</a><p>함수 없이 남아 있던 고아 docstring 정리 (동작 변경 없음)</p></div></div>
+  </div>
+  <div class="links"><a class="lk" href="https://github.com/sedoll/sedoll" target="_blank" rel="noopener">전체 PR 기록 보기 ↗</a></div>
+</div></section>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap cols">
+  <div>
+    <p class="label">About</p>
+    <h2 class="h2 kr">기능보다<br>운영되는 구조를.</h2>
+    <p class="sub">자동화 서비스를 직접 운영하며, 기능 구현보다 장애를 추적하고 재처리할 수 있는 구조가 더 중요하다는 것을 배웠습니다. 팀 프로젝트에서는 팀장으로 Git 관리와 팀원 지원을 맡으며 협업과 커뮤니케이션을 익혔습니다.</p>
+  </div>
+  <dl class="kv">
+    <dt>경력</dt><dd>천재교육 — T셀파 웹서비스 운영,개발 <br>(2024.02 ~ 2026.02)</dd>
+    <dt>교육, 학력</dt><dd>천재IT아카데미 교육 수료 (2023.08 ~ .12)<br>공주대학교 컴퓨터공학과 (2021.03 ~ 2023.08)<br>유한대학교 전자공학과 (2017.03 ~ 2021.02)</dd>
+    <dt>Backend</dt><dd>Java, Spring Boot, JPA, MyBatis, Python, FastAPI</dd>
+    <dt>Frontend</dt><dd>TypeScript, React, Next.js, JavaScript, FreeMarker</dd>
+    <dt>Data · Infra</dt><dd>PostgreSQL, MariaDB, MSSQL, Docker, n8n, GitHub Actions</dd>
+    <dt>AI</dt><dd>OpenAI API, Gemini/Gemma API, OpenCV, MediaPipe</dd>
+  </dl>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="h2 disp">LET'S TALK.</h2>
+  <a class="mail" href="mailto:donhanm12@gmail.com">donhanm12@gmail.com</a>
+  <div class="links">
+    <a class="lk" href="https://github.com/sedoll" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="lk" href="https://blog.naver.com/tmvmffpsej" target="_blank" rel="noopener">Blog ↗</a>
+    <a class="lk" href="https://velog.io/@sedo11/posts" target="_blank" rel="noopener">Velog ↗</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Oh Sehoon</span><a href="#top">맨 위로 ↑</a></div></footer>
+<script>
+// mobile menu toggle; closes after a link is chosen
+const nav=document.getElementById('nav'),btn=nav.querySelector('.menu-btn');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+nav.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
+</script>
 </body>
-
 </html>
