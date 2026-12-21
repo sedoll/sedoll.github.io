@@ -611,7 +611,7 @@
       + (iss.lede ? '<p class="lede">' + esc(iss.lede) + '</p>' : '')
       + '</div>'
       + '<div class="board">'
-      + '<div class="board-head"><span class="b-kick">Today’s Numbers</span><span>5개 분야 대표 수치</span></div>'
+      + '<div class="board-head"><span class="b-kick">Today’s Numbers</span><span>' + (iss.sections || []).length + '개 분야 대표 수치</span></div>'
       + '<div class="kpis">' + kpis + '</div>'
       + '</div>';
 
